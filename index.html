@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>هلا، صناعات صديقة للبيئة</title>
+<meta name="description" content="هلا، علامة صناعات صديقة للبيئة: قناني، أكواب، ترامز، صانعة مياه غازية بلا كهرباء، وعصاري من فاكهة طبيعية.">
+<meta property="og:title" content="هلا، صناعات صديقة للبيئة">
+<meta property="og:description" content="علامة تجارية تهدف لصناعة منتجات مستدامة تحافظ على البيئة.">
+<meta property="og:image" content="https://1r0j6of43f.ucarecd.net/7ce63aa6-065e-44db-8c68-fde1de3f1bdf/-/scale_crop/1200x630/center/">
+<meta name="theme-color" content="#5fb63a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1000'%3E%3Ccircle cx='500' cy='500' r='500' fill='%235fb63a'/%3E%3Cpath transform='translate(150 250) scale(.72)' fill='none' stroke='%23fff' stroke-width='62' stroke-linecap='round' d='M78 133C120 163 163 192 205 223C270 270 381 360 381 460C381 520 340 562 281 562C205 562 163 490 163 400C163 330 180 265 212 215C240 170 285 141 335 141C400 141 432 195 443 255C455 325 455 400 475 460C495 530 540 570 592 570C680 570 734 490 734 385C734 290 695 207 636 207C600 207 578 245 578 280C578 380 650 480 690 525C715 552 745 567 780 567C850 567 886 490 886 400C886 270 805 137 695 137C630 137 578 190 578 280'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/readex-pro-arabic-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="50 100 870 505">
+    <path d="M78 133C120 163 163 192 205 223C270 270 381 360 381 460C381 520 340 562 281 562C205 562 163 490 163 400C163 330 180 265 212 215C240 170 285 141 335 141C400 141 432 195 443 255C455 325 455 400 475 460C495 530 540 570 592 570C680 570 734 490 734 385C734 290 695 207 636 207C600 207 578 245 578 280C578 380 650 480 690 525C715 552 745 567 780 567C850 567 886 490 886 400C886 270 805 137 695 137C630 137 578 190 578 280" fill="none" stroke="currentColor" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <svg viewBox="50 100 870 505"><path id="loaderLine" d="M78 133C120 163 163 192 205 223C270 270 381 360 381 460C381 520 340 562 281 562C205 562 163 490 163 400C163 330 180 265 212 215C240 170 285 141 335 141C400 141 432 195 443 255C455 325 455 400 475 460C495 530 540 570 592 570C680 570 734 490 734 385C734 290 695 207 636 207C600 207 578 245 578 280C578 380 650 480 690 525C715 552 745 567 780 567C850 567 886 490 886 400C886 270 805 137 695 137C630 137 578 190 578 280" fill="none" stroke="#fff" stroke-width="36" stroke-linecap="round"/></svg>
+</div>
+
+<div class="wipe" id="wipe" aria-hidden="true"><svg><use href="#logo"/></svg></div>
+<canvas id="water" aria-hidden="true"></canvas>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<a class="skip" href="#main">تخطّي للمحتوى</a>
+
+<header class="top">
+  <a class="brand" href="#hero" aria-label="هلا، بداية الصفحة"><svg aria-hidden="true"><use href="#logo"/></svg></a>
+  <nav aria-label="أقسام الصفحة">
+    <a href="#vision">رؤيتنا</a>
+    <a href="#colors">القناني</a>
+    <a href="#soda">المياه الغازية</a>
+    <a href="#juice">عصاري</a>
+    <a href="#family">الأكواب والترامز</a>
+    <a href="#planet">البيئة</a>
+  </nav>
+  <div class="end-side"><button class="btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">القائمة</button><a class="btn btn-solid" href="https://www.hala.eco/">تسوّق</a></div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="القائمة" hidden>
+  <button class="btn" id="menuClose" type="button">إغلاق</button>
+  <nav aria-label="القائمة الكاملة">
+    <a href="#vision">رؤيتنا</a><a href="#colors">القناني</a><a href="#soda">المياه الغازية</a><a href="#juice">عصاري</a><a href="#family">الأكواب والترامز</a><a href="#planet">البيئة</a>
+  </nav>
+  <p><a href="tel:+9647800885555" dir="ltr">0780 088 5555</a><a href="https://www.instagram.com/hala.eco/">إنستغرام</a></p>
+</div>
+
+<main id="main">
+
+  <section id="hero" class="hero">
+    <h1 class="giant hero-word behind" aria-label="هلا، صناعات صديقة للبيئة">هـلا</h1>
+    <div class="slot" data-slot="hero"><img class="fallback" alt="قنينة هلا 750 مل" data-src="https://1r0j6of43f.ucarecd.net/51bf73eb-4eb4-4b38-9ff1-0adc0267ff5d/-/preview/900x900/"></div>
+    <div class="hero-copy front">
+      <p class="lead">صناعات صديقة للبيئة، من قنينة الماي لحد العصير.</p>
+      <div class="row">
+        <a class="btn btn-solid" href="https://www.hala.eco/">تسوّق هلا</a>
+        <a class="btn" href="#vision">شوف رؤيتنا</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="vision" class="vision" aria-labelledby="visionTitle">
+    <div class="pin">
+      <svg class="vision-line behind" viewBox="50 100 870 505" aria-hidden="true"><path id="visionLine" d="M78 133C120 163 163 192 205 223C270 270 381 360 381 460C381 520 340 562 281 562C205 562 163 490 163 400C163 330 180 265 212 215C240 170 285 141 335 141C400 141 432 195 443 255C455 325 455 400 475 460C495 530 540 570 592 570C680 570 734 490 734 385C734 290 695 207 636 207C600 207 578 245 578 280C578 380 650 480 690 525C715 552 745 567 780 567C850 567 886 490 886 400C886 270 805 137 695 137C630 137 578 190 578 280" fill="none" stroke="currentColor" stroke-width="44" stroke-linecap="round"/></svg>
+      <div class="vision-copy front">
+        <h2 id="visionTitle">رؤيتنا</h2>
+        <p id="visionText">نصنع منتجات صديقة للبيئة، حتى تتحسّن جودة حياتنا وصحتنا العامة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="colors" class="colors" aria-labelledby="colorsTitle">
+    <div class="pin behind">
+      <div class="layer" id="cBackA" aria-hidden="true"><p class="giant color-word">فلامنكو</p></div>
+      <div class="layer" id="cBackB" aria-hidden="true"><p class="giant color-word"></p></div>
+      <i class="floor" aria-hidden="true"></i>
+      <div class="slot" data-slot="colors"></div>
+    </div>
+    <div class="pin over front">
+      <div class="layer" id="cFrontA"><h2 id="colorsTitle">17 لون. واحد منهم إلك.</h2></div>
+      <div class="layer" id="cFrontB" aria-hidden="true"><p class="as-h2">17 لون. واحد منهم إلك.</p></div>
+      <div class="color-buy">
+        <p><b id="colorName">فلامنكو</b><span>750 مل بـ24,000 د.ع</span></p>
+        <a class="btn btn-solid" href="https://www.hala.eco/product/cmfe1op2600mat99z83qhl72w">اطلب هذا اللون</a>
+      </div>
+      <div class="rack" id="rack" role="group" aria-label="ألوان القنينة"></div>
+    </div>
+  </section>
+
+  <section id="parts" class="parts" aria-labelledby="partsTitle">
+    <div class="pin front parts-ui">
+      <div class="parts-head">
+        <h2 id="partsTitle">انكسر جزء؟<br>بدّل الجزء.</h2>
+        <p>كل قطعة تنفك وتتبدّل لوحدها، مع ضمان سنة كاملة ضد أي خلل مصنعي.</p>
+      </div>
+      <div class="slot" data-slot="parts"></div>
+      <svg class="leaders" id="leaders" aria-hidden="true"></svg>
+      <ol class="calls" id="calls">
+        <li class="call c1" data-part="lid"><h3>الغطاء</h3><p>بفتحتين: وحدة للشرب المباشر، ووحدة لتعبئة الماي والثلج.</p><a href="https://www.hala.eco/product/cmg51fhos00hke7ekfulmggpt">غطاء بديل 4,500 د.ع</a></li>
+        <li class="call c2" data-part="wall"><h3>الجدار</h3><p>طبقتين ستانلس ستيل 304 وبينهن عزل فراغي. البرودة تبقى 24 ساعة.</p></li>
+        <li class="call c3" data-part="coat"><h3>الطلاء</h3><p>مقاوم للخدش وصديق للبيئة، بـ17 لون.</p></li>
+        <li class="call c4" data-part="boot"><h3>القاعدة</h3><p>تنفك وتتبدّل، وتكدر تختارها بلون ثاني.</p><a href="https://www.hala.eco/product/cmg51jdxr00hye7ekd81wqu8a">قاعدة بديلة 3,000 د.ع</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="sizes" class="sizes" aria-labelledby="sizesTitle">
+    <h2 id="sizesTitle" class="front">شكد تشرب باليوم؟</h2>
+    <ul class="size-row front">
+      <li><div class="slot s500" data-slot="s500"></div><a href="https://www.hala.eco/product/cmfjsjglx01e7t99zd5dw2rtt"><strong>500<small>مل</small></strong><span>18,000 د.ع</span></a></li>
+      <li><div class="slot s750" data-slot="sizes"></div><a href="https://www.hala.eco/product/cmfe1op2600mat99z83qhl72w"><strong>750<small>مل</small></strong><span>24,000 د.ع</span></a></li>
+      <li><div class="slot s1200" data-slot="s1200"></div><a href="https://www.hala.eco/product/clsnctwxj0000l6091xw6wi23"><strong>1200<small>مل</small></strong><span>32,000 د.ع</span></a></li>
+    </ul>
+  </section>
+
+  <section id="soda" class="soda" aria-labelledby="sodaTitle">
+    <div class="soda-copy front">
+      <h2 id="sodaTitle">بلا كهرباء.<br>بلا بطاريات.<br>بس اكبس.</h2>
+      <p>صانعة المياه الغازية من هلا تحوّل الماي العادي إلى ماي فوّار، وتوصلك ويّا قنينة غاز مُعبّأة وجاهزة.</p>
+      <dl>
+        <div><dt>قنينة الغاز الوحدة</dt><dd>لحد 60 لتر</dd></div>
+        <div><dt>خلصت؟ تبديلها</dt><dd>8,000 د.ع</dd></div>
+      </dl>
+      <a class="btn btn-solid" href="https://www.hala.eco/product/cmfau1xhm008qt99z788r2cv9">اطلب الجهاز بـ88,000 د.ع</a>
+    </div>
+    <div class="soda-stage">
+      <div class="slot" data-slot="soda"></div>
+      <button class="press front" id="press" type="button">اكبس</button>
+    </div>
+  </section>
+
+  <section id="juice" class="juice" aria-labelledby="juiceTitle">
+    <div class="pin behind" aria-hidden="true">
+      <p class="giant juice-word" id="jA">كرز</p>
+      <p class="giant juice-word" id="jB"></p>
+    </div>
+    <div class="pin over front juice-ui">
+      <div class="wheel" id="wheel" aria-hidden="true"></div>
+      <div class="juice-head">
+        <h2 id="juiceTitle">عصاري</h2>
+        <p>مركّز فاكهة طبيعية بتسع نكهات. امزجه ويّا الماي العادي أو الغازي.</p>
+      </div>
+      <div class="juice-pick">
+        <button type="button" id="juicePrev" aria-label="النكهة السابقة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        <p id="juiceName">كرز</p>
+        <button type="button" id="juiceNext" aria-label="النكهة التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      </div>
+      <div class="juice-facts">
+        <dl>
+          <div><dt>فاكهة</dt><dd id="juicePct">60%</dd></div>
+          <div><dt>سكر فركتوز أقل</dt><dd>75%</dd></div>
+          <div><dt>من كل عبوة</dt><dd>12 لتر</dd></div>
+        </dl>
+        <a class="btn btn-solid" href="https://www.hala.eco/product/cmt01cecs004e0i7ny6svntve">اطلب عصاري بـ12,000 د.ع</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="family" class="family" aria-labelledby="familyTitle">
+    <div class="pin">
+    <h2 id="familyTitle">للقهوة، للجاي، وللطريق</h2>
+    <div class="panels">
+      <a class="panel" style="--p:#12655d;--i:#eafff6" href="https://www.hala.eco/product/cmkybm40u001c7gxq5xkrjob5">
+        <span class="giant panel-word" aria-hidden="true">محبوب</span>
+        <div class="slot" data-slot="mahboob"></div>
+        <div class="panel-copy"><h3>محبوب 480</h3><p>حار لحد 6 ساعات، وبارد لحد 24.</p><b>24,000 د.ع</b></div>
+      </a>
+      <a class="panel" style="--p:#ff8d75;--i:#4a0f0a" href="https://www.hala.eco/product/cm5mb1bm900jououh3rwnrmgx">
+        <span class="giant panel-word" aria-hidden="true">ترمز</span>
+        <div class="slot" data-slot="thermos"></div>
+        <div class="panel-copy"><h3>ترمز 750</h3><p>يحافظ على السخونة لحد 10 ساعات.</p><b>29,000 د.ع</b></div>
+      </a>
+      <a class="panel" style="--p:#ffcf33;--i:#3d2a00" href="https://www.hala.eco/product/cmv50me3g00d90iadottcdvcf">
+        <span class="giant panel-word" aria-hidden="true">كلاسك</span>
+        <div class="slot" data-slot="classic"></div>
+        <div class="panel-copy"><h3>كلاسك لتر واحد</h3><p>لباب الثلاجة، وتركب على صانعة المياه الغازية.</p><b>22,000 د.ع</b></div>
+      </a>
+      <a class="panel" style="--p:#cfe99b;--i:#17330a" href="https://www.hala.eco/product/cm5m9ak7w00jguouhy87g0wqi">
+        <span class="giant panel-word" aria-hidden="true">مك</span>
+        <div class="slot" data-slot="mug"></div>
+        <div class="panel-copy"><h3>مك 480</h3><p>حار لحد 3 ساعات، وبارد لحد 24.</p><b>22,000 د.ع</b></div>
+      </a>
+    </div>
+    </div>
+  </section>
+
+  <section id="planet" class="planet" aria-labelledby="planetTitle">
+    <div class="planet-scroll">
+      <div class="pin front">
+        <div class="slot" data-slot="planet"></div>
+        <div class="planet-copy">
+          <h2 id="planetTitle"><b id="planetNum">1,095</b><span id="planetTxt">قنينة بلاستك بالسنة</span></h2>
+          <p id="planetSub"></p>
+        </div>
+        <div class="planet-ask" role="group" aria-label="شكد مرّة تعبّي قنينة 750 مل باليوم؟">
+          <span>شكد مرّة تعبّي 750 مل باليوم؟</span>
+          <div id="refills"><button type="button" aria-pressed="false">1</button><button type="button" aria-pressed="true">2</button><button type="button" aria-pressed="false">3</button><button type="button" aria-pressed="false">4</button></div>
+        </div>
+      </div>
+    </div>
+    <ul class="keep front">
+      <li><h3>انكسر الغطاء؟</h3><p>تبدّله بـ4,500 د.ع، والقنينة تبقى وياك.</p></li>
+      <li><h3>خلص الغاز؟</h3><p>نستلم القنينة الفارغة وتاخذ بدالها وحدة معبّاة بـ8,000 د.ع.</p></li>
+      <li><h3>تعبت القاعدة؟</h3><p>قاعدة جديدة بـ3,000 د.ع، وتكدر تغيّر لونها.</p></li>
+    </ul>
+  </section>
+
+  <section id="end" class="end" aria-labelledby="endTitle">
+    <div class="slot" data-slot="logo"></div>
+    <div class="end-copy front">
+      <h2 id="endTitle">هلا بيك</h2>
+      <a class="btn btn-solid btn-big" href="https://www.hala.eco/">ادخل المتجر</a>
+    </div>
+    <footer class="front">
+      <a href="tel:+9647800885555" dir="ltr">0780 088 5555</a>
+      <a href="https://www.instagram.com/hala.eco/">إنستغرام</a>
+      <a href="https://checkout.thewayl.com/track?utm_source=hala&utm_medium=store_footer">تتبّع طلبك</a>
+      <span>علامة تجارية تهدف لصناعة منتجات مستدامة تحافظ على البيئة.</span>
+    </footer>
+  </section>
+</main>
+
+<noscript><style>.loader{display:none}.slot .fallback{display:block}</style></noscript>
+<script defer src="vendor/gsap.min.js"></script>
+<script defer src="vendor/ScrollTrigger.min.js"></script>
+<script defer src="vendor/SplitText.min.js"></script>
+<script defer src="vendor/DrawSVGPlugin.min.js"></script>
+<script defer src="vendor/lenis.min.js"></script>
+<script defer src="vendor/three.min.js"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/water.js"></script>
+<script defer src="js/models.js"></script>
+<script defer src="js/swarm.js"></script>
+<script defer src="js/main.js"></script>
+</body>
+</html>
