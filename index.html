@@ -56,7 +56,7 @@
 
   <section id="hero" class="hero">
     <h1 class="giant hero-word behind" aria-label="هلا، صناعات صديقة للبيئة">هـلا</h1>
-    <div class="slot" data-slot="hero"><img class="fallback" alt="قنينة هلا 750 مل" data-src="https://1r0j6of43f.ucarecd.net/51bf73eb-4eb4-4b38-9ff1-0adc0267ff5d/-/preview/900x900/"></div>
+    <div class="slot" data-slot="hero"><img class="fallback" alt="قنينة هلا 750 مل" data-src="https://1r0j6of43f.ucarecd.net/51bf73eb-4eb4-4b38-9ff1-0adc0267ff5d/-/preview/900x900/"></div>
     <div class="hero-copy front">
       <p class="lead">صناعات صديقة للبيئة، من قنينة الماي لحد العصير.</p>
       <div class="row">
@@ -78,16 +78,16 @@
 
   <section id="colors" class="colors" aria-labelledby="colorsTitle">
     <div class="pin behind">
-      <div class="layer" id="cBackA" aria-hidden="true"><p class="giant color-word">فلامنكو</p></div>
-      <div class="layer" id="cBackB" aria-hidden="true"><p class="giant color-word"></p></div>
+      <div class="layer" id="cBackA" aria-hidden="true"><p class="giant word"></p></div>
+      <div class="layer" id="cBackB" aria-hidden="true"><p class="giant word"></p></div>
       <i class="floor" aria-hidden="true"></i>
       <div class="slot" data-slot="colors"></div>
     </div>
     <div class="pin over front">
-      <div class="layer" id="cFrontA"><h2 id="colorsTitle">17 لون. واحد منهم إلك.</h2></div>
-      <div class="layer" id="cFrontB" aria-hidden="true"><p class="as-h2">17 لون. واحد منهم إلك.</p></div>
+      <div class="layer" id="cFrontA"><h2 id="colorsTitle">17 لون. واحد منهم إلك.</h2></div>
+      <div class="layer" id="cFrontB" aria-hidden="true"><p class="as-h2">17 لون. واحد منهم إلك.</p></div>
       <div class="color-buy">
-        <p><b id="colorName">فلامنكو</b><span>750 مل بـ24,000 د.ع</span></p>
+        <p><b id="colorName">فلامنكو</b><span>750 مل</span><strong>24,000 د.ع</strong></p>
         <a class="btn btn-solid" href="https://www.hala.eco/product/cmfe1op2600mat99z83qhl72w">اطلب هذا اللون</a>
       </div>
       <div class="rack" id="rack" role="group" aria-label="ألوان القنينة"></div>
@@ -96,27 +96,32 @@
 
   <section id="parts" class="parts" aria-labelledby="partsTitle">
     <div class="pin front parts-ui">
-      <div class="parts-head">
-        <h2 id="partsTitle">انكسر جزء؟<br>بدّل الجزء.</h2>
-        <p>كل قطعة تنفك وتتبدّل لوحدها، مع ضمان سنة كاملة ضد أي خلل مصنعي.</p>
-      </div>
       <div class="slot" data-slot="parts"></div>
-      <svg class="leaders" id="leaders" aria-hidden="true"></svg>
-      <ol class="calls" id="calls">
-        <li class="call c1" data-part="lid"><h3>الغطاء</h3><p>بفتحتين: وحدة للشرب المباشر، ووحدة لتعبئة الماي والثلج.</p><a href="https://www.hala.eco/product/cmg51fhos00hke7ekfulmggpt">غطاء بديل 4,500 د.ع</a></li>
-        <li class="call c2" data-part="wall"><h3>الجدار</h3><p>طبقتين ستانلس ستيل 304 وبينهن عزل فراغي. البرودة تبقى 24 ساعة.</p></li>
-        <li class="call c3" data-part="coat"><h3>الطلاء</h3><p>مقاوم للخدش وصديق للبيئة، بـ17 لون.</p></li>
-        <li class="call c4" data-part="boot"><h3>القاعدة</h3><p>تنفك وتتبدّل، وتكدر تختارها بلون ثاني.</p><a href="https://www.hala.eco/product/cmg51jdxr00hye7ekd81wqu8a">قاعدة بديلة 3,000 د.ع</a></li>
-      </ol>
+      <div class="parts-side">
+        <div class="parts-head">
+          <h2 id="partsTitle">انكسر جزء؟<br>بدّل الجزء.</h2>
+          <p>كل قطعة تنفك وتتبدّل لوحدها. اختار ألوانك، وكلها متناسقة ويا بعض.</p>
+          <button class="btn btn-solid" id="mixBtn" type="button">فاجئني بطقم</button>
+        </div>
+        <ol class="calls" id="calls">
+          <li class="call on"><h3><button type="button">الغطاء</button></h3><div><p>القديم ينفك، والجديد يركب مكانه. بفتحتين: وحدة للشرب ووحدة لتعبئة الثلج.</p><div class="sw" data-part="lid" role="group" aria-label="لون الغطاء"></div><a class="btn" href="https://www.hala.eco/product/cmg51fhos00hke7ekfulmggpt">غطاء بديل 4,500 د.ع</a></div></li>
+          <li class="call"><h3><button type="button">القاعدة</button></h3><div><p>تنسحب من جوّه وتتبدّل، وتكدر تختارها بلون ثاني.</p><div class="sw" data-part="boot" role="group" aria-label="لون القاعدة"></div><a class="btn" href="https://www.hala.eco/product/cmg51jdxr00hye7ekd81wqu8a">قاعدة بديلة 3,000 د.ع</a></div></li>
+          <li class="call"><h3><button type="button">الجدار</button></h3><div><p>طبقتين ستانلس ستيل 304 وبينهن عزل فراغي. البرودة تبقى 24 ساعة.</p></div></li>
+          <li class="call"><h3><button type="button">الطلاء</button></h3><div><p>مقاوم للخدش وصديق للبيئة، بـ17 لون.</p><div class="sw" data-part="body" role="group" aria-label="لون الطلاء"></div></div></li>
+        </ol>
+      </div>
     </div>
   </section>
 
   <section id="sizes" class="sizes" aria-labelledby="sizesTitle">
-    <h2 id="sizesTitle" class="front">شكد تشرب باليوم؟</h2>
+    <div class="drink front">
+      <h2 id="sizesTitle">شكد تشرب باليوم؟</h2>
+      <div class="gauge"><input type="range" id="litres" min="1" max="4" step="0.5" value="2" aria-label="كمية الماي باليوم باللتر"><output id="litresOut" for="litres">2 لتر</output></div>
+    </div>
     <ul class="size-row front">
-      <li><div class="slot s500" data-slot="s500"></div><a href="https://www.hala.eco/product/cmfjsjglx01e7t99zd5dw2rtt"><strong>500<small>مل</small></strong><span>18,000 د.ع</span></a></li>
-      <li><div class="slot s750" data-slot="sizes"></div><a href="https://www.hala.eco/product/cmfe1op2600mat99z83qhl72w"><strong>750<small>مل</small></strong><span>24,000 د.ع</span></a></li>
-      <li><div class="slot s1200" data-slot="s1200"></div><a href="https://www.hala.eco/product/clsnctwxj0000l6091xw6wi23"><strong>1200<small>مل</small></strong><span>32,000 د.ع</span></a></li>
+      <li><div class="slot s500" data-slot="s500"></div><a href="https://www.hala.eco/product/cmfjsjglx01e7t99zd5dw2rtt"><strong>500<small>مل</small></strong><b class="times" data-ml="500">4 مرات</b><span>18,000 د.ع</span></a></li>
+      <li><div class="slot s750" data-slot="sizes"></div><a href="https://www.hala.eco/product/cmfe1op2600mat99z83qhl72w"><strong>750<small>مل</small></strong><b class="times" data-ml="750">3 مرات</b><span>24,000 د.ع</span></a></li>
+      <li><div class="slot s1200" data-slot="s1200"></div><a href="https://www.hala.eco/product/clsnctwxj0000l6091xw6wi23"><strong>1200<small>مل</small></strong><b class="times" data-ml="1200">مرتين</b><span>32,000 د.ع</span></a></li>
     </ul>
   </section>
 
@@ -125,10 +130,10 @@
       <h2 id="sodaTitle">بلا كهرباء.<br>بلا بطاريات.<br>بس اكبس.</h2>
       <p>صانعة المياه الغازية من هلا تحوّل الماي العادي إلى ماي فوّار، وتوصلك ويّا قنينة غاز مُعبّأة وجاهزة.</p>
       <dl>
-        <div><dt>قنينة الغاز الوحدة</dt><dd>لحد 60 لتر</dd></div>
-        <div><dt>خلصت؟ تبديلها</dt><dd>8,000 د.ع</dd></div>
+        <div><dt>قنينة الغاز الوحدة</dt><dd>لحد 60 لتر</dd></div>
+        <div><dt>خلصت؟ تبديلها</dt><dd>8,000 د.ع</dd></div>
       </dl>
-      <a class="btn btn-solid" href="https://www.hala.eco/product/cmfau1xhm008qt99z788r2cv9">اطلب الجهاز بـ88,000 د.ع</a>
+      <a class="btn btn-solid" href="https://www.hala.eco/product/cmfau1xhm008qt99z788r2cv9">اطلب الجهاز بـ88,000 د.ع</a>
     </div>
     <div class="soda-stage">
       <div class="slot" data-slot="soda"></div>
@@ -138,8 +143,7 @@
 
   <section id="juice" class="juice" aria-labelledby="juiceTitle">
     <div class="pin behind" aria-hidden="true">
-      <p class="giant juice-word" id="jA">كرز</p>
-      <p class="giant juice-word" id="jB"></p>
+      <div class="jbox" id="jBox"><p class="giant word" id="jA"></p><p class="giant word" id="jB"></p></div>
     </div>
     <div class="pin over front juice-ui">
       <div class="wheel" id="wheel" aria-hidden="true"></div>
@@ -147,18 +151,20 @@
         <h2 id="juiceTitle">عصاري</h2>
         <p>مركّز فاكهة طبيعية بتسع نكهات. امزجه ويّا الماي العادي أو الغازي.</p>
       </div>
-      <div class="juice-pick">
-        <button type="button" id="juicePrev" aria-label="النكهة السابقة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-        <p id="juiceName">كرز</p>
-        <button type="button" id="juiceNext" aria-label="النكهة التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-      </div>
+      <p class="sr" id="juiceName" aria-live="polite">كرز</p>
       <div class="juice-facts">
         <dl>
           <div><dt>فاكهة</dt><dd id="juicePct">60%</dd></div>
           <div><dt>سكر فركتوز أقل</dt><dd>75%</dd></div>
-          <div><dt>من كل عبوة</dt><dd>12 لتر</dd></div>
+          <div><dt>من كل عبوة</dt><dd>12 لتر</dd></div>
         </dl>
-        <a class="btn btn-solid" href="https://www.hala.eco/product/cmt01cecs004e0i7ny6svntve">اطلب عصاري بـ12,000 د.ع</a>
+        <div class="juice-row">
+          <a class="btn btn-solid" href="https://www.hala.eco/product/cmt01cecs004e0i7ny6svntve">اطلب عصاري بـ12,000 د.ع</a>
+        <div class="juice-pick">
+          <button type="button" id="juicePrev" aria-label="النكهة السابقة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          <button type="button" id="juiceNext" aria-label="النكهة التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        </div>
+        </div>
       </div>
     </div>
   </section>
@@ -170,22 +176,22 @@
       <a class="panel" style="--p:#12655d;--i:#eafff6" href="https://www.hala.eco/product/cmkybm40u001c7gxq5xkrjob5">
         <span class="giant panel-word" aria-hidden="true">محبوب</span>
         <div class="slot" data-slot="mahboob"></div>
-        <div class="panel-copy"><h3>محبوب 480</h3><p>حار لحد 6 ساعات، وبارد لحد 24.</p><b>24,000 د.ع</b></div>
+        <div class="panel-copy"><h3>محبوب 480</h3><p>حار لحد 6 ساعات، وبارد لحد 24.</p><b>24,000 د.ع</b></div>
       </a>
       <a class="panel" style="--p:#ff8d75;--i:#4a0f0a" href="https://www.hala.eco/product/cm5mb1bm900jououh3rwnrmgx">
         <span class="giant panel-word" aria-hidden="true">ترمز</span>
         <div class="slot" data-slot="thermos"></div>
-        <div class="panel-copy"><h3>ترمز 750</h3><p>يحافظ على السخونة لحد 10 ساعات.</p><b>29,000 د.ع</b></div>
+        <div class="panel-copy"><h3>ترمز 750</h3><p>يحافظ على السخونة لحد 10 ساعات.</p><b>29,000 د.ع</b></div>
       </a>
       <a class="panel" style="--p:#ffcf33;--i:#3d2a00" href="https://www.hala.eco/product/cmv50me3g00d90iadottcdvcf">
         <span class="giant panel-word" aria-hidden="true">كلاسك</span>
         <div class="slot" data-slot="classic"></div>
-        <div class="panel-copy"><h3>كلاسك لتر واحد</h3><p>لباب الثلاجة، وتركب على صانعة المياه الغازية.</p><b>22,000 د.ع</b></div>
+        <div class="panel-copy"><h3>كلاسك لتر واحد</h3><p>لباب الثلاجة، وتركب على صانعة المياه الغازية.</p><b>22,000 د.ع</b></div>
       </a>
       <a class="panel" style="--p:#cfe99b;--i:#17330a" href="https://www.hala.eco/product/cm5m9ak7w00jguouhy87g0wqi">
         <span class="giant panel-word" aria-hidden="true">مك</span>
         <div class="slot" data-slot="mug"></div>
-        <div class="panel-copy"><h3>مك 480</h3><p>حار لحد 3 ساعات، وبارد لحد 24.</p><b>22,000 د.ع</b></div>
+        <div class="panel-copy"><h3>مك 480</h3><p>حار لحد 3 ساعات، وبارد لحد 24.</p><b>22,000 د.ع</b></div>
       </a>
     </div>
     </div>
@@ -199,16 +205,17 @@
           <h2 id="planetTitle"><b id="planetNum">1,095</b><span id="planetTxt">قنينة بلاستك بالسنة</span></h2>
           <p id="planetSub"></p>
         </div>
-        <div class="planet-ask" role="group" aria-label="شكد مرّة تعبّي قنينة 750 مل باليوم؟">
-          <span>شكد مرّة تعبّي 750 مل باليوم؟</span>
+        <div class="planet-ask" role="group" aria-label="شكد مرّة تعبّي قنينة 750 مل باليوم؟">
+          <span>شكد مرّة تعبّي 750 مل باليوم؟</span>
           <div id="refills"><button type="button" aria-pressed="false">1</button><button type="button" aria-pressed="true">2</button><button type="button" aria-pressed="false">3</button><button type="button" aria-pressed="false">4</button></div>
         </div>
       </div>
     </div>
-    <ul class="keep front">
-      <li><h3>انكسر الغطاء؟</h3><p>تبدّله بـ4,500 د.ع، والقنينة تبقى وياك.</p></li>
-      <li><h3>خلص الغاز؟</h3><p>نستلم القنينة الفارغة وتاخذ بدالها وحدة معبّاة بـ8,000 د.ع.</p></li>
-      <li><h3>تعبت القاعدة؟</h3><p>قاعدة جديدة بـ3,000 د.ع، وتكدر تغيّر لونها.</p></li>
+    <ul class="keep">
+      <li class="k-lid" style="--p:#f6df8a;--i:#3a2c00"><div class="slot" data-slot="kLid"></div><div><h3>انكسر الغطاء؟</h3><p>تبدّله بـ4,500 د.ع، والقنينة تبقى وياك.</p></div></li>
+      <li class="k-gas" style="--p:#ff9dbb;--i:#43091f"><div class="slot" data-slot="kGas"></div><div><h3>خلص الغاز؟</h3><p>نستلم القنينة الفارغة وتاخذ بدالها وحدة معبّاة بـ8,000 د.ع.</p></div></li>
+      <li class="k-year" style="--p:#0d534d;--i:#e6fff3"><div class="slot" data-slot="kYear"></div><div><h3>ضمان سنة</h3><p>ضد أي خلل مصنعي.</p></div></li>
+      <li class="k-boot" style="--p:#cfe99b;--i:#17330a"><div class="slot" data-slot="kBoot"></div><div><h3>تعبت القاعدة؟</h3><p>قاعدة جديدة بـ3,000 د.ع، وتكدر تغيّر لونها.</p></div></li>
     </ul>
   </section>
 

@@ -30,16 +30,26 @@ window.HALA = {
     {id:'rose',     name:'جوري',        bottle:'#de2a22', bg:'#c71f1c'},
     {id:'mint',     name:'نعناع',       bottle:'#8fd0a0', bg:'#a5dcb3'}
   ],
-  // img: صورة العبوة بمجلد img/juice، tint: لون العصير بالجهاز، bg: لون المشهد، pct: نسبة الفاكهة المكتوبة على العبوة
+  // أطقم القطع: لكل لون قنينة، الغطاء والقاعدة والطلاء الجديد، كلهن من عائلة لون وحدة. stage: خلفية قسم الأجزاء
+  // lids و boots و coats: الخيارات اللي تطلع للزبون، وكلها تنلبس ويا بعض
+  kits: {
+    flamingo: ['sand','baby','rose','flamingo','sunflower'], laser: ['pine','pistachio','mint','sand','laser'], pistachio: ['pine','mint','laser','sand','pistachio'],
+    iron: ['sand','flamingo','snow','pistachio','iron'], lavender: ['eggplant','baby','pink','snow','lavender'], night: ['ocean','sand','snow','baby','night'],
+    ocean: ['night','snow','sand','lavender','ocean'], pink: ['baby','eggplant','lavender','rose','pink'], sand: ['flamingo','orange','pine','pistachio','sand'],
+    pine: ['mint','sand','pistachio','laser','pine'], sunflower: ['orange','sand','iron','flamingo','sunflower'], snow: ['ocean','night','iron','lavender','snow'],
+    baby: ['pink','lavender','eggplant','rose','baby'], orange: ['sunflower','sand','rose','flamingo','orange'], eggplant: ['lavender','baby','pink','snow','eggplant'],
+    rose: ['flamingo','sand','baby','orange','rose'], mint: ['pine','pistachio','sand','ocean','mint']
+  },
+  // img: صورة العبوة بمجلد img/juice، tint: لون العصير بالجهاز، bg: لون المشهد، word: لون الاسم الكبير (من غطاء العبوة ورسمتها)، pct: نسبة الفاكهة المكتوبة على العبوة
   flavors: [
-    {name:'كرز',        img:'cherry',    tint:'#e0193f', bg:'#e5344e', pct:60},
-    {name:'ليمون',      img:'lemon',     tint:'#f2e34a', bg:'#f7d93a', pct:60},
-    {name:'مانجو',      img:'mango',     tint:'#ff9d1c', bg:'#ff8b2b', pct:60},
-    {name:'خوخ',        img:'peach',     tint:'#ffab7d', bg:'#ff9d85', pct:60},
-    {name:'عنب',        img:'grape',     tint:'#9ac24a', bg:'#8cc044', pct:60},
-    {name:'توت العليق', img:'raspberry', tint:'#f0457f', bg:'#ff6d95', pct:60},
-    {name:'كشمش أسود',  img:'currant',   tint:'#7a3a8c', bg:'#5a2a78', pct:60},
-    {name:'إسكنجبيل',   img:'elder',     tint:'#cfe39a', bg:'#d7e59b', pct:60},
-    {name:'كولا',       img:'cola',      tint:'#6b2a14', bg:'#43170f', pct:50}
+    {name:'كرز',        img:'cherry',    tint:'#e0193f', bg:'#ffb0c2', word:'#c8102f', pct:60},
+    {name:'ليمون',      img:'lemon',     tint:'#f2e34a', bg:'#ffdd45', word:'#2a62c9', pct:60},
+    {name:'مانجو',      img:'mango',     tint:'#ff9d1c', bg:'#ffa02e', word:'#a3104f', pct:60},
+    {name:'خوخ',        img:'peach',     tint:'#ffab7d', bg:'#ffb796', word:'#6a358f', pct:60},
+    {name:'عنب',        img:'grape',     tint:'#9ac24a', bg:'#b4dc62', word:'#65287c', pct:60},
+    {name:'توت العليق', img:'raspberry', tint:'#f0457f', bg:'#ff93b4', word:'#b80f3c', pct:60},
+    {name:'كشمش أسود',  img:'currant',   tint:'#7a3a8c', bg:'#55268a', word:'#f6e6b4', pct:60},
+    {name:'إسكنجبيل',   img:'elder',     tint:'#cfe39a', bg:'#e6ee8f', word:'#2b5fb8', pct:60},
+    {name:'كولا',       img:'cola',      tint:'#6b2a14', bg:'#3a110b', word:'#ff5140', pct:50}
   ]
 };
